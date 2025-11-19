@@ -1,0 +1,84 @@
+### Java ###
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/timing.properties
+mvnw
+mvnw.cmd
+
+### Gradle (dacă apare) ###
+.gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IDE ###
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.springBeans
+
+# VS Code
+.vscode/
+
+# STS / Spring Tool Suite
+.apt_generated
+.sts4-cache
+.factorypath
+
+### OS ###
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+### Logs / Temp ###
+logs/
+*.log
+*.tmp
+*.bak
+
+### Flyway ###
+# (dacă folosești migrații generate temporar)
+flyway.conf
+flyway-history.log
+
+### Docker ###
+/docker-compose.override.yml
+.env
+.docker/
+.dockerignore
+
+### Testcontainers ###
+# unele versiuni pot crea volume temporare sau fișiere config
+testcontainers.properties
+
+### Misc ###
+HELP.md
